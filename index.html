@@ -171,6 +171,7 @@ body.show .risco{transform:scaleX(1)}
 .magia:focus-visible,#cortina button:focus-visible,.bauBtn:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .botaoMagia{text-align:center;margin-top:10px}
 .palcoCasal{position:relative;max-width:460px;margin:-6px auto 10px}
+.palcoCasal .portal{transition:opacity .6s}.palcoCasal.dancando .portal{opacity:0}
 .casal{position:relative;display:block;width:100%;overflow:visible}
 .casal *{transform-box:view-box}
 .casal .respira{animation:resp 3s ease-in-out infinite}
@@ -494,7 +495,7 @@ tam(); addEventListener('resize',tam);
 const pts=Array.from({length:70},()=>({x:Math.random(),y:Math.random(),v:.2+Math.random()*.8,f:Math.random()*6.28,r:.6+Math.random()*1.6}));
 let faiscas=[];
 function explosao(x,y,n){ if(RM) return; for(let i=0;i<n;i++){ const a=Math.random()*6.28, s=2+Math.random()*7; faiscas.push({x:x*dpr,y:y*dpr,vx:Math.cos(a)*s*dpr,vy:Math.sin(a)*s*dpr-2*dpr,l:1,r:(1+Math.random()*2.2)*dpr}); } }
-document.getElementById('magia').addEventListener('click',e=>{ const cs=document.getElementById('casal'); cs.classList.remove('dancando'); void cs.getBoundingClientRect(); cs.classList.add('dancando'); clearTimeout(window._dz); window._dz=setTimeout(()=>cs.classList.remove('dancando'),12100); explosao(e.clientX||innerWidth/2,e.clientY||innerHeight/2,120); document.getElementById('palco').animate([{filter:'brightness(1)'},{filter:'brightness(1.6)'},{filter:'brightness(1)'}],{duration:900}); });
+document.getElementById('magia').addEventListener('click',e=>{ const cs=document.getElementById('casal'); cs.classList.remove('dancando'); void cs.getBoundingClientRect(); cs.classList.add('dancando'); cs.parentElement.classList.add('dancando'); clearTimeout(window._dz); window._dz=setTimeout(()=>{cs.classList.remove('dancando');cs.parentElement.classList.remove('dancando')},12100); explosao(e.clientX||innerWidth/2,e.clientY||innerHeight/2,120); document.getElementById('palco').animate([{filter:'brightness(1)'},{filter:'brightness(1.6)'},{filter:'brightness(1)'}],{duration:900}); });
 let t0=performance.now();
 function estrela(x,y,s,a){ cx.globalAlpha=a; cx.beginPath(); cx.moveTo(x,y-s); cx.lineTo(x+s*.25,y); cx.lineTo(x,y+s); cx.lineTo(x-s*.25,y); cx.closePath(); cx.moveTo(x-s,y); cx.lineTo(x,y-s*.25); cx.lineTo(x+s,y); cx.lineTo(x,y+s*.25); cx.closePath(); cx.fill(); }
 function loop(now){
