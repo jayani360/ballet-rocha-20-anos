@@ -3,541 +3,361 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ballet Rocha 20 Anos</title>
+<title>Ballet Rocha | Escola de Ballet em Juazeiro do Norte</title>
+<meta name="description" content="Ballet Rocha: há 20 anos realizando sonhos nas pontas dos pés em Juazeiro do Norte. Matrículas abertas para 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Federo&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Federo&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: noite de estreia, delicada e festiva, como o folder do espetáculo
-   IDEA: o próprio programa do espetáculo, lido no palco com as cortinas abertas
-   PICTURE: palco roxo com refletores, logo 20 anos, bailarina de caixinha de música girando
+/* VOICE: escola de dança de família, elegante e acolhedora, 20 anos de história
+   IDEA: a escola como um palco aberto: cortinas roxas, luz dourada, a sapatilha que começa tudo
+   PICTURE: palco com o logo 20 anos e a bailarina de caixinha de música girando
    COLOUR and TYPE: roxo profundo do palco, dourado do logo, branco; Cinzel Decorative, Federo, Quicksand
-   LAYOUT: uma coluna que segue a ordem do folder, faixas de largura total */
-:root{color-scheme:dark;--bg:#12051f;--ink:#f6efff;--soft:#d9c8ef;--gold:#e9bd62;--gold2:#ffe3a3;--gold3:#b8822f;--card:rgba(58,22,92,.62);--line:rgba(233,189,98,.35)}
+   LAYOUT: página única de escola: início, história, equipe, aulas, espetáculo, matrículas, parceiros */
+:root{color-scheme:dark;--bg:#12051f;--ink:#f6efff;--soft:#d9c8ef;--gold:#e9bd62;--gold2:#ffe3a3;--gold3:#b8822f;--card:rgba(58,22,92,.62);--line:rgba(233,189,98,.35);--zap:#25d366}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Quicksand,system-ui,sans-serif;overflow-x:clip}
-body.fechado{overflow:hidden}
 h1,h2,h3{font-family:"Cinzel Decorative",Georgia,serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
 .ouro{background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
-.band{padding:clamp(48px,8vw,110px) max(5vw,18px);position:relative}
-.wrap{max-width:1000px;margin:0 auto}
+.band{padding:clamp(56px,8vw,110px) max(5vw,18px);position:relative}
+.wrap{max-width:1100px;margin:0 auto}
+.secTit{font-size:clamp(30px,5vw,46px);text-align:center;margin-bottom:12px}
+.secSub{text-align:center;color:var(--soft);font:clamp(19px,2.6vw,23px)/1.4 Federo,serif;margin:0 auto 34px;max-width:46ch}
+.vidro{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(22px,4vw,40px);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 20px 60px rgba(0,0,0,.35)}
 .rev{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
 .rev.on{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:40px;font:700 17px Quicksand,sans-serif;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn-zap{background:var(--zap);color:#fff;box-shadow:0 0 0 6px rgba(37,211,102,.2),0 10px 30px rgba(0,0,0,.4)}
+.btn-ouro{background:linear-gradient(var(--gold2),var(--gold));color:#2a0838}
+.btn-linha{border:1px solid var(--line);color:var(--ink);background:rgba(233,189,98,.06)}
+.btn svg{width:24px;height:24px;flex:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rev{opacity:1;transform:none}}
 </style>
 </head>
-<body class="fechado">
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.4 3.4 14.6 14.6 0 0 0 5.6 4.9c2.1.9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></symbol></svg>
 
-<!-- fundo fixo: palco + poeira dourada -->
+<!-- fundo fixo -->
 <style>
 #palco{position:fixed;inset:0;z-index:-2;background:#12051f url(palco.jpg) center 30%/cover no-repeat}
-#palco::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,rgba(18,5,31,.15),rgba(18,5,31,.78) 75%),linear-gradient(180deg,rgba(18,5,31,.2),rgba(18,5,31,.55))}
+#palco::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,rgba(18,5,31,.2),rgba(18,5,31,.82) 75%),linear-gradient(180deg,rgba(18,5,31,.25),rgba(18,5,31,.6))}
 #poeira{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
 </style>
 <div id="palco"></div>
 <canvas id="poeira"></canvas>
 
-<!-- cortina de abertura -->
+<!-- topo -->
 <style>
-#cortina{position:fixed;inset:0;z-index:50;display:grid;place-items:center;pointer-events:none}
-#cortina .lado{position:absolute;top:0;bottom:0;width:51%;pointer-events:auto;transition:transform 2.2s cubic-bezier(.7,0,.2,1);
-  background:repeating-linear-gradient(90deg,#3d0f55 0 6px,#6a1f8c 22px,#8d34b3 30px,#5a1a7a 40px,#3d0f55 52px),#4a1366;box-shadow:inset 0 -40px 60px rgba(0,0,0,.45)}
-#cortina .lado::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16px;background:repeating-linear-gradient(90deg,var(--gold3) 0 3px,transparent 3px 7px),linear-gradient(var(--gold),var(--gold)) top/100% 3px no-repeat}
-#cortina .esq{left:0;transform-origin:left}#cortina .dir{right:0;transform-origin:right}
-#cortina .sanefa{position:absolute;top:0;left:0;right:0;height:64px;background:linear-gradient(#2a0838,#5b1a7d);border-bottom:3px solid var(--gold);transition:transform 2.2s .3s ease;pointer-events:auto}
-#cortina button{position:relative;z-index:2;pointer-events:auto;font:600 17px Quicksand,sans-serif;color:#2a0838;background:linear-gradient(var(--gold2),var(--gold));border:0;border-radius:40px;padding:16px 30px;min-height:48px;cursor:pointer;box-shadow:0 0 0 6px rgba(233,189,98,.25),0 10px 40px rgba(0,0,0,.5);animation:pulsa 1.6s ease-in-out infinite;transition:opacity .5s}
-#cortina .marca{position:absolute;z-index:2;top:20%;width:min(70vw,360px);filter:drop-shadow(0 6px 24px rgba(0,0,0,.6));transition:opacity .6s}
-#cortina.aberta .esq{transform:translateX(-96%) scaleX(.4)}#cortina.aberta .dir{transform:translateX(96%) scaleX(.4)}
-#cortina.aberta .sanefa{transform:translateY(-100%)}#cortina.aberta button,#cortina.aberta .marca{opacity:0;pointer-events:none}
-#cortina.fim{display:none}
-@keyframes pulsa{50%{box-shadow:0 0 0 14px rgba(233,189,98,.08),0 10px 40px rgba(0,0,0,.5)}}
+header{position:sticky;top:0;z-index:20;background:rgba(18,5,31,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topo{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:8px max(4vw,14px)}
+.topo .marca{flex:none;display:flex}.topo .marca img{height:46px;width:auto}
+.topo nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1;justify-content:safe center}
+.topo nav a{flex:none;color:var(--soft);text-decoration:none;font:15px Federo,serif;padding:8px 12px;border-radius:30px;min-height:40px;display:flex;align-items:center;border:1px solid transparent}
+.topo nav a:hover,.topo nav a.atual{color:var(--gold2);border-color:var(--line)}
+.topo .cta{flex:none;min-height:42px;padding:8px 18px;font-size:15px}
+@media(max-width:820px){.topo nav{display:none}.topo{justify-content:space-between}}
 </style>
-<div id="cortina" aria-hidden="false">
-  <div class="lado esq"></div><div class="lado dir"></div><div class="sanefa"></div>
-  <img class="marca" src="logo.webp" alt="Ballet Rocha 20 Anos">
-  <button id="abrir" type="button">Abrir as cortinas ✦</button>
-</div>
-
-<!-- navegação -->
-<style>
-nav{position:sticky;top:0;z-index:20;background:rgba(18,5,31,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(4vw,12px);scrollbar-width:none;justify-content:safe center}
-nav a{flex:none;color:var(--soft);text-decoration:none;font:500 15px Federo,serif;padding:8px 14px;border-radius:30px;min-height:40px;display:flex;align-items:center;border:1px solid transparent}
-nav a:hover,nav a.atual{color:var(--gold2);border-color:var(--line);background:rgba(233,189,98,.08)}
-</style>
-<nav aria-label="Seções"><div class="scroll">
-  <a href="#inicio">Início</a><a href="#ato1">1º Ato</a><a href="#ato2">2º Ato</a><a href="#bau">Baú das lembranças</a><a href="#ficha">Ficha técnica</a><a href="#patrocinadores">Patrocinadores</a><a href="#making">Making of</a><a href="#matriculas">Matrículas 2027</a>
-</div></nav>
+<header><div class="topo">
+  <a class="marca" href="#inicio" aria-label="Ballet Rocha, início"><img src="logo.webp" alt="Ballet Rocha 20 Anos"></a>
+  <nav aria-label="Seções"><a href="#historia">Nossa história</a><a href="#equipe">Equipe</a><a href="#aulas">Aulas</a><a href="#ballet">História do ballet</a><a href="#espetaculo">Espetáculo 20 anos</a><a href="#contato">Contato</a></nav>
+  <a class="btn btn-zap cta" href="#matriculas">Matrículas 2027</a>
+</div></header>
 
 <!-- HERO -->
 <style>
-#inicio{min-height:calc(100svh - 62px);display:grid;align-content:center;text-align:center;gap:18px;padding-top:36px}
-.esp{font-size:clamp(34px,8vw,64px);letter-spacing:.04em}
-.esp span{display:inline-block;opacity:0;transform:translateY(-30px) scale(1.4);filter:blur(6px)}
-body.show .esp span{animation:letra .8s cubic-bezier(.2,.9,.3,1.3) forwards}
-@keyframes letra{to{opacity:1;transform:none;filter:none}}
-.risco{width:min(360px,70%);height:2px;margin:0 auto;background:linear-gradient(90deg,transparent,var(--gold),transparent);transform:scaleX(0);transition:transform 1.2s 1.4s}
-body.show .risco{transform:scaleX(1)}
-.heroGrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);align-items:center;gap:10px;max-width:980px;margin:0 auto;width:100%}
-.logoBox{position:relative}
-.logo{width:min(560px,100%);filter:drop-shadow(0 0 22px rgba(233,189,98,.35));animation:flutua 6s ease-in-out infinite}
+#inicio{min-height:calc(100svh - 62px);display:grid;align-items:center}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:30px;align-items:center}
+.selo{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:30px;background:rgba(37,211,102,.14);border:1px solid rgba(37,211,102,.5);color:#bff5d3;font-weight:700;font-size:15px;margin-bottom:18px}
+.selo i{width:9px;height:9px;border-radius:50%;background:var(--zap);box-shadow:0 0 10px var(--zap);animation:pisca 1.4s infinite}
+@keyframes pisca{50%{opacity:.3}}
+.hero .logo{width:min(560px,100%);filter:drop-shadow(0 0 22px rgba(233,189,98,.35));animation:flutua 6s ease-in-out infinite}
 @keyframes flutua{50%{transform:translateY(-10px)}}
-.lema{font:clamp(22px,4.2vw,34px)/1.3 Federo,serif;color:var(--ink);margin:0}
+.hero h1{font-size:0;height:0;overflow:hidden}
+.lema{font:clamp(24px,3.6vw,34px)/1.3 Federo,serif;margin:14px 0 10px}
 .lema b{font-weight:400;color:var(--gold)}
-.dias{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:620px;width:100%;margin:8px auto 0}
-.dia{border:1px solid var(--line);border-radius:18px;padding:16px 12px;background:var(--card);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.dia small{display:inline-block;font:600 13px Quicksand;color:#2a0838;background:var(--soft);border-radius:20px;padding:3px 12px;margin-bottom:6px}
-.dia strong{display:block;font:clamp(20px,3.6vw,26px) Federo,serif;color:var(--ink)}
-.dia span{color:var(--gold2);font-weight:600;white-space:nowrap}
-.dia.hoje{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 0 34px rgba(233,189,98,.35);animation:brilha 2.4s ease-in-out infinite}
-.dia.hoje small{background:linear-gradient(var(--gold2),var(--gold))}
-.dia.passou{opacity:.55}
-@keyframes brilha{50%{box-shadow:0 0 0 1px var(--gold),0 0 50px rgba(233,189,98,.55)}}
-.local{font:18px Federo,serif;color:var(--soft);margin:0}
-#contagem{font-weight:600;color:var(--gold2);min-height:1.6em;margin:0}
-.desce{margin:8px auto 0;color:var(--soft);font-size:14px;text-decoration:none;display:grid;justify-items:center;gap:2px}
-.desce i{width:22px;height:34px;border:2px solid var(--line);border-radius:14px;position:relative}
-.desce i::after{content:"";position:absolute;left:50%;top:6px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--gold);animation:rola 1.6s infinite}
-@keyframes rola{to{transform:translateY(12px);opacity:0}}
-/* bailarina da caixinha de música */
-.caixinha{width:min(240px,60vw);margin:0 auto;overflow:visible}
+.hero p.intro{color:var(--soft);max-width:52ch;margin:0 0 26px}
+.botoes{display:flex;flex-wrap:wrap;gap:12px}
+.caixinha{width:min(260px,60vw);margin:0 auto;overflow:visible}
 .caixinha .gira{transform-box:fill-box;transform-origin:50% 50%;animation:pirueta 3.2s cubic-bezier(.45,0,.55,1) infinite}
 @keyframes pirueta{0%{transform:scaleX(1)}20%{transform:scaleX(.08)}40%{transform:scaleX(-1)}60%{transform:scaleX(.08)}80%,100%{transform:scaleX(1)}}
-.caixinha .braco{transform-box:view-box;animation:portDeBras 3.2s ease-in-out infinite}
-.caixinha .be{transform-origin:92px 80px}.caixinha .bd{transform-origin:108px 80px;animation-name:portDeBras2}
-@keyframes portDeBras{0%,30%{transform:rotate(0)}55%,75%{transform:rotate(-78deg)}100%{transform:rotate(0)}}
-@keyframes portDeBras2{0%,30%{transform:rotate(0)}55%,75%{transform:rotate(78deg)}100%{transform:rotate(0)}}
-.caixinha .luz{animation:luz 3.2s ease-in-out infinite}
-@keyframes luz{50%{opacity:.35}}
-@media(max-width:700px){.heroGrid{grid-template-columns:minmax(0,1fr)}.caixinha{width:120px;margin-top:-10px}}
+.caixinha .braco{transform-box:view-box;animation:pb 3.2s ease-in-out infinite}
+.caixinha .be{transform-origin:92px 80px}.caixinha .bd{transform-origin:108px 80px;animation-name:pb2}
+@keyframes pb{0%,30%{transform:rotate(0)}55%,75%{transform:rotate(-78deg)}100%{transform:rotate(0)}}
+@keyframes pb2{0%,30%{transform:rotate(0)}55%,75%{transform:rotate(78deg)}100%{transform:rotate(0)}}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);text-align:center}.hero p.intro{margin-inline:auto}.botoes{justify-content:center}.caixinha{width:150px;order:-1}}
 </style>
-<section id="inicio" class="band">
-  <h1 class="esp" aria-label="Espetáculo"></h1>
-  <div class="risco"></div>
-  <div class="heroGrid">
-    <div class="logoBox"><img class="logo" src="logo.webp" alt="Ballet Rocha 20 Anos"></div>
-    <svg class="caixinha" viewBox="0 0 200 300" role="img" aria-label="Bailarina girando na caixinha de música">
-      <defs>
-        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3a3"/><stop offset="1" stop-color="#b8822f"/></linearGradient>
-        <radialGradient id="g2"><stop offset="0" stop-color="#ffe3a3" stop-opacity=".55"/><stop offset="1" stop-color="#ffe3a3" stop-opacity="0"/></radialGradient>
-      </defs>
-      <ellipse class="luz" cx="100" cy="150" rx="90" ry="120" fill="url(#g2)"/>
-      <g class="gira" fill="none" stroke="url(#g1)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="100" cy="36" r="6" fill="url(#g1)"/>
-        <circle cx="100" cy="52" r="11"/>
-        <path d="M100 63v8"/>
-        <path d="M91 74q9-5 18 0l-4 38q-5 4-10 0z" fill="rgba(233,189,98,.28)"/>
-        <g class="braco be"><path d="M92 80q-24-16-12-48q6-12 16-10"/></g>
-        <g class="braco bd"><path d="M108 80q24-16 12-48q-6-12-16-10"/></g>
-        <path d="M52 118q48-22 96 0q-48 14-96 0z" fill="rgba(233,189,98,.3)"/>
-        <path d="M52 118l8 6l8-5l8 6l8-5l8 6l8-6l8 6l8-6l8 5l8-6l8 5l8-6"/>
-        <path d="M96 124l-2 64l1 46"/>
-        <path d="M104 124l14 34l-17 16"/>
-        <path d="M95 234l-3 6"/>
-      </g>
-      <ellipse cx="100" cy="246" rx="58" ry="9" fill="#5b1a7d" stroke="url(#g1)" stroke-width="2"/>
-      <path d="M42 246v34q58 16 116 0v-34" fill="#3d0f55" stroke="url(#g1)" stroke-width="2"/>
-      <path d="M52 262q48 12 96 0M62 272q38 9 76 0" fill="none" stroke="url(#g1)" stroke-width="1.4" opacity=".8"/>
-    </svg>
+<section id="inicio" class="band"><div class="wrap hero">
+  <div>
+    <span class="selo"><i></i>Matrículas abertas para 2027</span>
+    <h1>Ballet Rocha</h1>
+    <img class="logo" src="logo.webp" alt="Ballet Rocha 20 Anos">
+    <p class="lema"><b>Há 20 anos,</b> realizando sonhos nas pontas dos pés.</p>
+    <p class="intro">Uma escola de ballet de família, em Juazeiro do Norte, que há duas décadas une histórias, transforma vidas e leva gerações de bailarinas e bailarinos ao palco.</p>
+    <div class="botoes">
+      <a class="btn btn-zap" href="#matriculas"><svg><use href="#wa"/></svg>Quero me matricular</a>
+      <a class="btn btn-linha" href="#historia">Conheça nossa história</a>
+    </div>
   </div>
-  <p class="lema"><b>Há 20 anos,</b> realizando sonhos nas pontas dos pés.</p>
-  <div class="dias" id="dias">
-    <div class="dia" data-d="5"><small>Sábado</small><strong>05 de dezembro</strong><span>às 19h</span></div>
-    <div class="dia" data-d="6"><small>Domingo</small><strong>06 de dezembro</strong><span>às 19h</span></div>
-  </div>
-  <p class="local">Centro de Convenções do Cariri</p>
-  <p id="contagem" aria-live="polite"></p>
-  <a class="desce" href="#ato1"><i></i>Conheça o espetáculo</a>
-</section>
+  <svg class="caixinha" viewBox="0 0 200 300" role="img" aria-label="Bailarina girando na caixinha de música">
+    <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3a3"/><stop offset="1" stop-color="#b8822f"/></linearGradient>
+    <radialGradient id="g2"><stop offset="0" stop-color="#ffe3a3" stop-opacity=".5"/><stop offset="1" stop-color="#ffe3a3" stop-opacity="0"/></radialGradient></defs>
+    <ellipse cx="100" cy="150" rx="90" ry="120" fill="url(#g2)"/>
+    <g class="gira" fill="none" stroke="url(#g1)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="100" cy="36" r="6" fill="url(#g1)"/><circle cx="100" cy="52" r="11"/><path d="M100 63v8"/>
+      <path d="M91 74q9-5 18 0l-4 38q-5 4-10 0z" fill="rgba(233,189,98,.28)"/>
+      <g class="braco be"><path d="M92 80q-24-16-12-48q6-12 16-10"/></g><g class="braco bd"><path d="M108 80q24-16 12-48q-6-12-16-10"/></g>
+      <path d="M52 118q48-22 96 0q-48 14-96 0z" fill="rgba(233,189,98,.3)"/><path d="M52 118l8 6l8-5l8 6l8-5l8 6l8-6l8 6l8-6l8 5l8-6l8 5l8-6"/>
+      <path d="M96 124l-2 64l1 46"/><path d="M104 124l14 34l-17 16"/><path d="M95 234l-3 6"/>
+    </g>
+    <ellipse cx="100" cy="246" rx="58" ry="9" fill="#5b1a7d" stroke="url(#g1)" stroke-width="2"/>
+    <path d="M42 246v34q58 16 116 0v-34" fill="#3d0f55" stroke="url(#g1)" stroke-width="2"/>
+    <path d="M52 262q48 12 96 0M62 272q38 9 76 0" fill="none" stroke="url(#g1)" stroke-width="1.4" opacity=".8"/>
+  </svg>
+</div></section>
 
-<!-- ATO 1 -->
+<!-- HISTÓRIA -->
 <style>
-.secTit{font-size:clamp(30px,5.4vw,46px);text-align:center;margin-bottom:28px}
-.vidro{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(22px,4vw,44px);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 20px 60px rgba(0,0,0,.35)}
-.texto p{margin:0 0 16px;max-width:68ch}
-.ato1{display:block}
-.eraUma{font:clamp(26px,4.6vw,38px) Federo,serif;color:var(--gold2);min-height:1.4em;margin:0 0 14px}
-.eraUma::after{content:"|";animation:pisca .8s steps(1) infinite;color:var(--gold)}
-.eraUma.ok::after{content:""}
-@keyframes pisca{50%{opacity:0}}
-.portal{position:relative;aspect-ratio:1;width:100%;max-width:220px;margin:0 auto}
-.portal i{position:absolute;inset:0;border-radius:50%;border:3px solid transparent;background:conic-gradient(from 0deg,transparent,var(--gold2),#c58bff,transparent 60%,var(--gold),transparent) border-box;-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 5px),#000 calc(100% - 4px));mask:radial-gradient(farthest-side,transparent calc(100% - 5px),#000 calc(100% - 4px));animation:giraP 5s linear infinite}
-.portal i:nth-child(2){inset:14%;animation-duration:3.4s;animation-direction:reverse;opacity:.8}
-.portal i:nth-child(3){inset:28%;animation-duration:2.4s;opacity:.6}
-.portal b{position:absolute;inset:36%;border-radius:50%;background:radial-gradient(#fff6dc,rgba(233,189,98,.4) 45%,transparent 70%);animation:respira 2.6s ease-in-out infinite}
-@keyframes giraP{to{transform:rotate(1turn)}}
-@keyframes respira{50%{transform:scale(1.25);opacity:.7}}
-.magia{font:600 17px Quicksand;color:#2a0838;background:linear-gradient(var(--gold2),var(--gold));border:0;border-radius:40px;padding:14px 26px;min-height:48px;cursor:pointer;box-shadow:0 8px 30px rgba(233,189,98,.3)}
-.magia:focus-visible,#cortina button:focus-visible,.bauBtn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.botaoMagia{text-align:center;margin-top:10px}
-.palcoCasal{position:relative;max-width:460px;margin:22px auto 4px}
-.palcoCasal::before{content:"";position:absolute;left:50%;top:-10px;width:340px;height:110%;transform:translateX(-50%);background:radial-gradient(ellipse 50% 60% at 50% 45%,rgba(255,227,163,.16),transparent 70%);pointer-events:none}
-.casal{position:relative;display:block;width:100%;overflow:visible}
-.casal *{transform-box:view-box}
-.casal .respira{animation:resp 3s ease-in-out infinite}
-@keyframes resp{50%{transform:translateY(-2px)}}
-.casal.dancando .respira{animation:none}
-.casal.dancando #ela{animation:elaMove 6s ease-in-out 2}
-.casal.dancando #ele{animation:eleMove 6s ease-in-out 2}
-.casal.dancando .giraEla{transform-origin:250px 120px;animation:giraEla 6s ease-in-out 2}
-.casal.dancando .eb1{transform-origin:243px 76px;animation:ebE 6s ease-in-out 2}
-.casal.dancando .eb2{transform-origin:257px 76px;animation:ebD 6s ease-in-out 2}
-.casal.dancando .ea1{transform-origin:140px 74px;animation:eaE 6s ease-in-out 2}
-.casal.dancando .ea2{transform-origin:160px 74px;animation:eaD 6s ease-in-out 2}
-.casal.dancando .pernaEla{transform-origin:253px 112px;animation:arabesque 6s ease-in-out 2}
-.casal.dancando .sombraEla{transform-origin:250px 214px;animation:sombra 6s ease-in-out 2}
-@keyframes elaMove{0%,8%{transform:none}20%{transform:translate(-46px,0)}30%,40%{transform:translate(-46px,-44px)}50%{transform:translate(-46px,0)}62%{transform:translate(14px,0)}80%{transform:translate(14px,0)}100%{transform:none}}
-@keyframes eleMove{0%,8%{transform:none}20%,50%{transform:translate(8px,0)}62%,80%{transform:translate(-22px,0)}100%{transform:none}}
-@keyframes giraEla{0%,52%{transform:scaleX(1)}58%{transform:scaleX(.06)}64%{transform:scaleX(-1)}70%{transform:scaleX(.06)}76%,100%{transform:scaleX(1)}}
-@keyframes ebE{0%,10%{transform:none}22%,45%{transform:rotate(78deg)}58%,74%{transform:rotate(70deg)}86%{transform:rotate(-12deg)}100%{transform:none}}
-@keyframes ebD{0%,10%{transform:none}22%,45%{transform:rotate(-78deg)}58%,74%{transform:rotate(-70deg)}86%{transform:rotate(40deg)}100%{transform:none}}
-@keyframes eaE{0%,10%{transform:none}22%{transform:rotate(-20deg)}30%,42%{transform:rotate(20deg)}62%,80%{transform:rotate(60deg)}100%{transform:none}}
-@keyframes eaD{0%,10%{transform:none}22%{transform:rotate(30deg)}30%,42%{transform:rotate(-96deg)}62%,80%{transform:rotate(-40deg)}100%{transform:none}}
-@keyframes arabesque{0%,20%{transform:none}30%,42%{transform:rotate(-70deg)}52%,80%{transform:none}86%{transform:rotate(-80deg)}96%,100%{transform:none}}
-@keyframes sombra{0%,20%{transform:none}30%,40%{transform:scale(.6);opacity:.4}50%,100%{transform:none}}
+.hist{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:center}
+.hist .texto p{margin:0 0 16px;max-width:60ch}
+.cap::first-letter{font:3.2em/.8 "Cinzel Decorative",serif;float:left;margin:6px 10px 0 0;color:var(--gold)}
+.foto{margin:0}
+.moldura{padding:8px;border-radius:20px;background:linear-gradient(135deg,var(--gold2),var(--gold3));box-shadow:0 0 44px rgba(233,189,98,.35)}
+.moldura img{display:block;width:100%;border-radius:13px}
+.foto figcaption{margin-top:10px;text-align:center;font:18px Federo,serif;color:var(--gold2)}
+.linha{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.marco{border:1px solid var(--line);border-radius:20px;padding:20px;background:var(--card);position:relative}
+.marco b{display:block;font:clamp(28px,4vw,38px) "Cinzel Decorative",serif;color:var(--gold)}
+.marco span{color:var(--soft)}
+@media(max-width:760px){.hist,.linha{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="ato1" class="band"><div class="wrap">
-  <h2 class="secTit ouro rev">Sinopse do 1º Ato</h2>
-  <div class="vidro rev ato1">
-    <div class="texto">
-      <p class="eraUma" id="eraUma" aria-label="Era uma vez..."></p>
-      <p>Era uma vez... um mundo onde a imaginação não tinha limites, a fantasia ganhava vida e os sonhos se transformavam em realidade!</p>
-      <p>Neste primeiro ato, convidamos você a embarcar em uma viagem encantada, onde bonecas ganham vida, pequenas bailarinas espalham delicadeza, brinquedos despertam para a dança e portais revelam mundos surpreendentes.</p>
-      <p>Entre magia, ternura e alegria, nossas pequenas grandes artistas nos lembrarão que todo sonho merece ser vivido.</p>
-      <p>Afinal, toda grande história começa com um simples “Era uma vez...”</p>
-    <div class="palcoCasal">
-      <svg class="casal" id="casal" viewBox="0 0 400 230" role="img" aria-label="Casal de bailarinos">
-        <defs><linearGradient id="gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3a3"/><stop offset="1" stop-color="#c48a35"/></linearGradient></defs>
-        <ellipse cx="200" cy="216" rx="150" ry="9" fill="rgba(233,189,98,.16)"/>
-        <ellipse class="sombraEla" cx="250" cy="214" rx="26" ry="4" fill="rgba(0,0,0,.35)"/>
-        <ellipse cx="150" cy="214" rx="26" ry="4" fill="rgba(0,0,0,.35)"/>
-        <g id="ele"><g class="respira" fill="none" stroke="url(#gc)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M139 46q11-14 23 0" />
-          <circle cx="150" cy="50" r="11"/>
-          <path d="M150 61v7"/>
-          <path d="M137 70q13-5 26 0l-5 46h-16z" fill="rgba(233,189,98,.26)"/>
-          <path d="M141 92h18"/>
-          <path d="M145 116l-4 52l-2 44M155 116l4 52l2 44"/>
-          <path d="M139 212h-8M161 212h8"/>
-          <g class="ea1"><path d="M140 74q-20 12-36 4"/></g>
-          <g class="ea2"><path d="M160 74q20 12 36 4"/></g>
-        </g></g>
-        <g id="ela"><g class="giraEla"><g class="respira" fill="none" stroke="url(#gc)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="250" cy="40" r="5" fill="url(#gc)"/>
-          <circle cx="250" cy="54" r="10"/>
-          <path d="M250 64v6"/>
-          <path d="M242 72q8-4 16 0l-3 34q-5 3-10 0z" fill="rgba(233,189,98,.3)"/>
-          <g class="eb1"><path d="M243 76q-18 8-36-2"/></g>
-          <g class="eb2"><path d="M257 76q18 8 36-2"/></g>
-          <path d="M208 110q42-18 84 0q-42 12-84 0z" fill="rgba(233,189,98,.3)"/>
-          <path d="M208 110l7 5l7-4l7 5l7-4l7 5l7-5l7 5l7-5l7 4l7-5l7 4l6-5"/>
-          <path d="M247 114l-2 58l1 40"/>
-          <g class="pernaEla"><path d="M253 114l2 58l-1 40"/></g>
-        </g></g></g>
-      </svg>
+<section id="historia" class="band"><div class="wrap">
+  <h2 class="secTit ouro rev">Nossa história</h2>
+  <p class="secSub rev">Tudo começou com o sonho de uma menina.</p>
+  <div class="hist">
+    <div class="texto vidro rev">
+      <p class="cap">O Ballet Rocha nasceu em uma pequena garagem, onde o amor de uma família pela dança deu os primeiros passos de uma história que transformaria muitas vidas.</p>
+      <p>O tempo passou, os sonhos cresceram e, entre conquistas, desafios, encontros e despedidas, a dança permaneceu como o elo que uniu uma família e tantas gerações de alunos.</p>
+      <p style="margin:0">Há vinte anos, o Ballet Rocha faz muito mais do que ensinar a dançar: une histórias, transforma vidas e continua realizando sonhos na ponta dos pés.</p>
     </div>
-      <div class="botaoMagia"><button class="magia" id="magia" type="button">Que a magia comece! ✦</button></div>
-    </div>
+    <figure class="foto rev"><div class="moldura"><img src="turma2007.jpg" alt="Turma infantil do Ballet Rocha em 2007"></div><figcaption>Turma infantil · 2007</figcaption></figure>
+  </div>
+  <div class="linha">
+    <div class="marco rev"><b>2006</b><span>O sonho de uma menina e uma pequena garagem dão início ao Ballet Rocha.</span></div>
+    <div class="marco rev" style="transition-delay:.1s"><b>20 anos</b><span>De aulas, palcos e gerações formadas pela dança, com a família Rocha à frente.</span></div>
+    <div class="marco rev" style="transition-delay:.2s"><b>2026</b><span>Espetáculo Ballet Rocha 20 Anos, no Centro de Convenções do Cariri.</span></div>
   </div>
 </div></section>
 
-<!-- CONVITE MATRÍCULA -->
+<!-- CONVITE -->
 <style>
-.convite{text-align:center;padding-block:clamp(30px,6vw,70px)}
-.convite .caixa{position:relative;max-width:760px;margin:0 auto;padding:clamp(28px,5vw,48px) clamp(20px,4vw,40px);border-radius:30px;background:radial-gradient(ellipse at 50% 0%,rgba(255,227,163,.18),transparent 60%),var(--card);border:1px solid var(--gold);box-shadow:0 0 50px rgba(233,189,98,.25);overflow:hidden}
-.convite .caixa::before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent,rgba(255,227,163,.12),transparent 30%);animation:giraP 9s linear infinite;pointer-events:none}
-.convite .sapatilha{display:block;width:64px;height:64px;margin:0 auto 6px;animation:flutua 4s ease-in-out infinite}
-.convite h2{position:relative;font-size:clamp(26px,4.6vw,40px)}
+.convite .caixa{position:relative;max-width:820px;margin:0 auto;text-align:center;padding:clamp(28px,5vw,48px) clamp(20px,4vw,40px);border-radius:30px;background:radial-gradient(ellipse at 50% 0%,rgba(255,227,163,.18),transparent 60%),var(--card);border:1px solid var(--gold);box-shadow:0 0 50px rgba(233,189,98,.25);overflow:hidden}
+.convite .caixa::before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent,rgba(255,227,163,.12),transparent 30%);animation:gira 9s linear infinite;pointer-events:none}
+@keyframes gira{to{transform:rotate(1turn)}}
+.convite h2{position:relative;font-size:clamp(26px,4.4vw,40px)}
 .convite p{position:relative;margin:12px auto 22px;max-width:52ch;color:var(--soft);font-size:18px}
-.convite .zap{position:relative;margin:0}
-.convite .brilhos i{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--gold2);box-shadow:0 0 10px var(--gold2);animation:cintila 2.4s ease-in-out infinite}
-@keyframes cintila{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:1;transform:scale(1)}}
+.convite .btn{position:relative}
 </style>
-<section class="band convite" id="convite"><div class="caixa rev">
-  <span class="brilhos" aria-hidden="true"><i style="left:8%;top:18%"></i><i style="left:88%;top:22%;animation-delay:.6s"></i><i style="left:14%;top:78%;animation-delay:1.2s"></i><i style="left:84%;top:74%;animation-delay:1.8s"></i><i style="left:50%;top:8%;animation-delay:.9s"></i></span>
-  <svg class="sapatilha" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe3a3"/><stop offset="1" stop-color="#c48a35"/></linearGradient></defs><path d="M22 6c4 0 6 6 6 14v18c0 8-4 16-10 18c-5 2-9-2-8-8l4-24c1-10 4-18 8-18z" fill="url(#gs)" opacity=".9"/><path d="M42 10c4 0 6 6 6 14v18c0 8-4 16-10 18c-5 2-9-2-8-8l4-24c1-10 4-18 8-18z" fill="url(#gs)"/><path d="M26 22q12 8 22 0M24 30q14 10 26 0" fill="none" stroke="#fff6dc" stroke-width="1.6" opacity=".8"/></svg>
+<section class="band convite"><div class="caixa rev">
   <h2 class="ouro">Venha fazer parte dessa magia</h2>
-  <p>Toda bailarina do palco de hoje já deu o primeiro passo um dia. O próximo pode ser o seu. Matrículas abertas para 2027.</p>
-  <a class="zap" href="https://wa.me/5588996500403?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20espet%C3%A1culo%20Ballet%20Rocha%2020%20Anos%20e%20quero%20fazer%20a%20matr%C3%ADcula%20para%202027." target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.4 3.4 14.6 14.6 0 0 0 5.6 4.9c2.1.9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>Matricule-se já</a>
+  <p>Toda bailarina que brilha no palco já deu o primeiro passo um dia. O próximo pode ser o seu.</p>
+  <a class="btn btn-zap" href="#matriculas"><svg><use href="#wa"/></svg>Matricule-se já</a>
 </div></section>
 
-<!-- ATO 2 -->
+<!-- EQUIPE -->
 <style>
-.ato2Logo{display:block;width:min(420px,80%);margin:0 auto 26px;filter:drop-shadow(0 0 20px rgba(233,189,98,.3))}
-.capitular::first-letter{font:3.2em/0.8 "Cinzel Decorative",serif;float:left;margin:6px 10px 0 0;color:var(--gold)}
+.equipe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pessoa{text-align:center;padding:26px 18px;border-radius:22px;background:var(--card);border:1px solid var(--line);transition:transform .3s,border-color .3s}
+.pessoa:hover{transform:translateY(-5px);border-color:var(--gold)}
+.pessoa .ini{width:76px;height:76px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;font:30px "Cinzel Decorative",serif;color:#2a0838;background:linear-gradient(var(--gold2),var(--gold));box-shadow:0 0 24px rgba(233,189,98,.4)}
+.pessoa h3{font:22px Federo,serif;color:var(--ink)}
+.pessoa p{margin:6px 0 0;color:var(--gold2);font-weight:600}
+.profs{margin-top:26px;text-align:center}
+.profs h3{font:18px Federo,serif;color:var(--gold);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.chips span{border:1px solid var(--line);border-radius:30px;padding:7px 16px;font-weight:600;background:rgba(233,189,98,.07)}
+@media(max-width:760px){.equipe{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="ato2" class="band"><div class="wrap">
-  <h2 class="secTit ouro rev">Sinopse do 2º Ato</h2>
-  <div class="vidro texto rev">
-    <p class="capitular">Tudo começou com o sonho de uma menina, em uma pequena garagem, onde o amor de uma família pela dança deu os primeiros passos de uma história que transformaria muitas vidas.</p>
-    <p>O tempo passou, os sonhos cresceram e, entre conquistas, desafios, encontros e despedidas, a dança permaneceu como o elo que uniu uma família e tantas gerações.</p>
-    <p>Neste espetáculo, Maria e Hernan convidam o público a abrir o baú das lembranças e embarcar em uma viagem emocionante pelos vinte anos do Ballet Rocha. Entre brincadeiras, descobertas e momentos de profunda emoção, os dois revivem a magia dos primeiros palcos, a força dos laços familiares e a coragem de recomeçar quando tudo parecia perdido.</p>
-    <p style="margin:0">Mais do que celebrar duas décadas de dança, esta é uma homenagem à família Rocha, aos bailarinos, professores, alunos, pais, parceiros e a todos que ajudaram a transformar um sonho em uma história tão especial.</p>
+<section id="equipe" class="band"><div class="wrap">
+  <h2 class="secTit ouro rev">Nossa equipe</h2>
+  <p class="secSub rev">Uma família que dança junto e ensina com amor.</p>
+  <div class="equipe">
+    <div class="pessoa rev"><div class="ini">B</div><h3>Beatriz Rocha</h3><p>Direção geral e coreografia</p></div>
+    <div class="pessoa rev" style="transition-delay:.1s"><div class="ini">C</div><h3>Clara Rocha</h3><p>Direção artística e coreografia</p></div>
+    <div class="pessoa rev" style="transition-delay:.2s"><div class="ini">C</div><h3>Carolina Rocha</h3><p>Ensaiadora geral e coreografia</p></div>
   </div>
+  <div class="profs rev"><h3>Professoras</h3><div class="chips"><span>Beatriz Rocha</span><span>Clara Rocha</span><span>Carolina Rocha</span><span>Bruna Vitória</span><span>Erika Denise</span><span>Kelly Silva</span><span>Laiane Nunes</span></div></div>
 </div></section>
 
-<!-- BAÚ DAS LEMBRANÇAS -->
+<!-- AULAS -->
 <style>
-#bau .wrap{text-align:center}
-.bauIntro{font:clamp(20px,3.4vw,26px) Federo,serif;color:var(--soft);margin:-10px 0 18px}
-.bauBtn{background:none;border:0;cursor:pointer;padding:0;display:block;margin:0 auto;width:min(320px,80vw);position:relative}
-.bauBtn svg{width:100%;overflow:visible}
-.tampa{transform-box:fill-box;transform-origin:50% 100%;transition:transform 1.2s cubic-bezier(.3,1.4,.4,1)}
-#bau.aberto .tampa{transform:rotateX(0) translateY(-34px) rotate(-14deg)}
-.raios{opacity:0;transition:opacity 1s .3s;transform-origin:160px 110px;animation:giraP 14s linear infinite}
-#bau.aberto .raios{opacity:1}
-.dica{display:inline-block;margin-top:8px;color:var(--gold2);font-weight:600;animation:pulsaT 1.6s ease-in-out infinite}
-#bau.aberto .dica{display:none}
-@keyframes pulsaT{50%{opacity:.4}}
-.bauBtn:not(:disabled):hover svg{animation:treme .5s}
-@keyframes treme{25%{transform:rotate(-2deg)}75%{transform:rotate(2deg)}}
-.lembranca{max-width:760px;margin:-40px auto 0;opacity:0;transform:translateY(60px) scale(.9);transition:opacity 1.2s .6s,transform 1.4s .6s cubic-bezier(.2,.9,.3,1.1);pointer-events:none}
-#bau.aberto .lembranca{opacity:1;transform:none;pointer-events:auto}
-.lembranca{max-width:980px}
-.fotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,34px);align-items:start}
-.foto{margin:0;transition:transform 1.4s cubic-bezier(.2,.9,.3,1.1)}
-.foto figcaption{margin-top:12px;font:clamp(17px,2.4vw,21px) Federo,serif;color:var(--gold2)}
-#bau .f1{transform:translate(40%,30px) rotate(-8deg);transition-delay:.6s}
-#bau .f2{transform:translate(-40%,30px) rotate(8deg);transition-delay:.9s}
-#bau.aberto .f1{transform:rotate(-2.5deg)}
-#bau.aberto .f2{transform:rotate(2deg)}
-.f1 .moldura img{filter:sepia(.15) contrast(1.02)}
-@media(max-width:640px){.fotos{grid-template-columns:minmax(0,1fr)}#bau .f1,#bau .f2{transform:translateY(30px)}#bau.aberto .f1{transform:rotate(-1.5deg)}#bau.aberto .f2{transform:rotate(1.5deg)}}
-.moldura{padding:10px;border-radius:22px;background:linear-gradient(135deg,var(--gold2),var(--gold3));box-shadow:0 0 50px rgba(233,189,98,.45);position:relative;overflow:hidden}
-.moldura img{display:block;width:100%;border-radius:14px}
-.moldura::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.45) 50%,transparent 60%);transform:translateX(-100%)}
-#bau.aberto .moldura::after{animation:reflexo 2.2s 1.6s}
-@keyframes reflexo{to{transform:translateX(100%)}}
-.lembranca blockquote{margin:22px 0 0;font:clamp(21px,3.6vw,28px)/1.35 Federo,serif}
-.lembranca blockquote b{font-weight:400;color:var(--gold)}
+.aulas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.aula{padding:28px 22px;border-radius:22px;background:var(--card);border:1px solid var(--line);position:relative;overflow:hidden}
+.aula svg{width:52px;height:52px;margin-bottom:12px}
+.aula h3{font:24px Federo,serif;color:var(--gold2);margin-bottom:6px}
+.aula p{margin:0;color:var(--soft)}
+.nota{text-align:center;margin-top:22px;color:var(--soft)}
+.nota a{color:var(--gold2)}
+@media(max-width:760px){.aulas{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="bau" class="band"><div class="wrap">
-  <h2 class="secTit ouro rev">O Baú das Lembranças</h2>
-  <p class="bauIntro rev">Assim como Maria e Hernan, abra o baú e reviva o começo desta história.</p>
-  <button class="bauBtn rev" id="bauBtn" type="button" aria-label="Abrir o baú das lembranças">
-    <svg viewBox="0 0 320 230">
-      <defs>
-        <linearGradient id="mad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a1f8c"/><stop offset="1" stop-color="#2e0a42"/></linearGradient>
-        <radialGradient id="raio"><stop offset="0" stop-color="#fff3cf" stop-opacity=".9"/><stop offset="1" stop-color="#e9bd62" stop-opacity="0"/></radialGradient>
-      </defs>
-      <g class="raios"><circle cx="160" cy="110" r="150" fill="url(#raio)"/>
-        <path d="M160 110L120-60H200ZM160 110L-20 20V90ZM160 110L340 20V90Z" fill="#ffe3a3" opacity=".25"/></g>
-      <rect x="40" y="110" width="240" height="110" rx="10" fill="url(#mad)" stroke="#e9bd62" stroke-width="3"/>
-      <path d="M40 150H280M90 110V220M230 110V220" stroke="#e9bd62" stroke-width="3"/>
-      <rect x="145" y="132" width="30" height="36" rx="5" fill="#e9bd62"/><circle cx="160" cy="146" r="5" fill="#2e0a42"/><path d="M160 150v10" stroke="#2e0a42" stroke-width="3"/>
-      <g class="tampa"><path d="M36 112V84q0-50 124-50t124 50v28z" fill="url(#mad)" stroke="#e9bd62" stroke-width="3"/>
-        <path d="M90 112V44M230 112V44" stroke="#e9bd62" stroke-width="3"/><path d="M60 92q100-34 200 0" fill="none" stroke="#ffe3a3" stroke-width="1.5" opacity=".7"/></g>
-    </svg>
-    <span class="dica">Toque para abrir ✦</span>
-  </button>
-  <div class="lembranca" aria-hidden="true">
-    <div class="fotos">
-      <figure class="foto f1"><div class="moldura"><img src="turma2007.jpg" alt="Turma infantil do Ballet Rocha em 2007"></div><figcaption>Turma infantil · 2007</figcaption></figure>
-      <figure class="foto f2"><div class="moldura"><img src="familia.jpg" alt="Família Rocha e bailarinas do Ballet Rocha"></div><figcaption>Família Rocha</figcaption></figure>
+<section id="aulas" class="band"><div class="wrap">
+  <h2 class="secTit ouro rev">Nossas aulas</h2>
+  <p class="secSub rev">Do primeiro plié ao palco, cada aluno no seu tempo.</p>
+  <div class="aulas">
+    <div class="aula rev"><svg viewBox="0 0 64 64" fill="none" stroke="#e9bd62" stroke-width="2.4" stroke-linecap="round"><circle cx="32" cy="12" r="6"/><path d="M32 18v14M22 26l10 4l10-4M20 40q12-8 24 0q-12 6-24 0M30 44l-2 14M34 44l2 14"/></svg><h3>Ballet infantil</h3><p>O primeiro contato com a dança, com ludicidade, musicalidade e muita delicadeza, para as pequenas grandes artistas.</p></div>
+    <div class="aula rev" style="transition-delay:.1s"><svg viewBox="0 0 64 64" fill="none" stroke="#e9bd62" stroke-width="2.4" stroke-linecap="round"><circle cx="30" cy="10" r="6"/><path d="M30 16l2 18M32 22l14-10M32 22l-16 4M18 40q14-10 28 0q-14 6-28 0M30 44l-4 16M34 44l14 8"/></svg><h3>Técnica e evolução</h3><p>Aulas de ballet clássico com disciplina e cuidado, desenvolvendo técnica, postura e expressão ao longo dos anos.</p></div>
+    <div class="aula rev" style="transition-delay:.2s"><svg viewBox="0 0 64 64" fill="none" stroke="#e9bd62" stroke-width="2.4" stroke-linecap="round"><path d="M8 54h48M12 54V18q20-10 40 0v36"/><path d="M12 18q6 14 0 26M52 18q-6 14 0 26"/><circle cx="32" cy="30" r="4"/><path d="M32 34v10M27 40h10"/></svg><h3>Corpo de baile e palco</h3><p>Os alunos vivem a experiência dos grandes espetáculos, como a celebração dos 20 anos do Ballet Rocha.</p></div>
+  </div>
+  <p class="nota rev">Turmas, idades e horários: <a href="#matriculas">fale com a gente pelo WhatsApp</a>.</p>
+</div></section>
+
+<!-- HISTÓRIA DO BALLET -->
+<style>
+.hb-top{display:flex;justify-content:center;gap:10px;margin:-14px 0 22px}
+.hb-top button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--gold2);font-size:22px;cursor:pointer}
+.hb-top button:hover{border-color:var(--gold)}
+.hb-top button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.trilho{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 18px;scrollbar-width:thin;scrollbar-color:var(--gold3) transparent}
+.era{flex:0 0 min(320px,82vw);scroll-snap-align:start;border-radius:22px;padding:24px 22px;background:var(--card);border:1px solid var(--line);position:relative}
+.era::before{content:"";position:absolute;left:22px;right:22px;top:0;height:3px;background:linear-gradient(90deg,var(--gold2),var(--gold3));border-radius:0 0 3px 3px}
+.era b{display:block;font:clamp(26px,3.4vw,32px) "Cinzel Decorative",serif;color:var(--gold)}
+.era h3{font:21px Federo,serif;color:var(--ink);margin:6px 0 8px}
+.era p{margin:0;color:var(--soft);font-size:16px}
+.curio{margin-top:18px;text-align:center;color:var(--soft)}
+.curio b{color:var(--gold2);font-weight:600}
+</style>
+<section id="ballet" class="band"><div class="wrap">
+  <h2 class="secTit ouro rev">A história do ballet</h2>
+  <p class="secSub rev">Cinco séculos de arte que chegam, todos os dias, às nossas salas de aula.</p>
+  <div class="hb-top"><button type="button" id="hbPrev" aria-label="Anterior">‹</button><button type="button" id="hbNext" aria-label="Próximo">›</button></div>
+  <div class="trilho rev" id="trilho">
+    <article class="era"><b>Séc. XV</b><h3>Cortes da Itália</h3><p>O ballet nasce nos salões da nobreza italiana do Renascimento, como espetáculo de dança, música e poesia nas grandes festas.</p></article>
+    <article class="era"><b>1661</b><h3>A França de Luís XIV</h3><p>O rei bailarino cria a Academia Real de Dança em Paris. É por isso que até hoje os passos têm nomes em francês: plié, pirouette, arabesque.</p></article>
+    <article class="era"><b>1832</b><h3>As sapatilhas de ponta</h3><p>No ballet romântico La Sylphide, Marie Taglioni dança nas pontas dos pés e cria a imagem da bailarina leve, quase etérea.</p></article>
+    <article class="era"><b>1841</b><h3>Giselle</h3><p>Estreia em Paris um dos ballets mais amados da história, cuja música embalou também a celebração dos 20 anos do Ballet Rocha.</p></article>
+    <article class="era"><b>Séc. XIX</b><h3>Os clássicos russos</h3><p>Na Rússia, Marius Petipa e Tchaikovsky criam O Lago dos Cisnes, A Bela Adormecida e O Quebra-Nozes, base do ballet clássico até hoje.</p></article>
+    <article class="era"><b>1909</b><h3>Os Ballets Russes</h3><p>A companhia de Diaghilev leva o ballet a novos caminhos, unindo dança, pintura e música moderna, e influencia o mundo inteiro.</p></article>
+    <article class="era"><b>1927</b><h3>O ballet no Brasil</h3><p>Nasce no Rio de Janeiro a escola de dança do Theatro Municipal, marco do ensino do ballet clássico no país.</p></article>
+    <article class="era"><b>2006</b><h3>O Ballet Rocha</h3><p>Em Juazeiro do Norte, o sonho de uma menina numa pequena garagem começa a escrever a nossa parte dessa história.</p></article>
+  </div>
+  <p class="curio rev"><b>Você sabia?</b> As cinco posições básicas dos pés, ensinadas na primeira aula, foram definidas ainda na corte francesa do século XVII.</p>
+</div></section>
+
+<!-- ESPETÁCULO -->
+<style>
+.esp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,44px);align-items:center}
+.esp .danca{width:100%;filter:drop-shadow(0 0 14px rgba(233,189,98,.6));clip-path:inset(0 100% 0 0);transition:clip-path 3s cubic-bezier(.4,0,.2,1)}
+.esp.on .danca{clip-path:inset(0 0 0 0)}
+.esp p{color:var(--soft);margin:0 0 18px}
+.esp blockquote{margin:0 0 22px;font:clamp(21px,3vw,27px)/1.35 Federo,serif}
+.esp blockquote b{font-weight:400;color:var(--gold)}
+.video{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;padding:6px;background:linear-gradient(135deg,var(--gold2),var(--gold3));margin-top:30px;box-shadow:0 0 44px rgba(233,189,98,.35)}
+.video iframe{width:100%;height:100%;border:0;border-radius:15px;display:block}
+@media(max-width:760px){.esp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="espetaculo" class="band"><div class="wrap">
+  <h2 class="secTit ouro rev">Espetáculo 20 anos</h2>
+  <p class="secSub rev">Dezembro de 2026, Centro de Convenções do Cariri.</p>
+  <div class="esp rev">
+    <img class="danca" src="bailarinas.webp" alt="Bailarinas desenhadas em linhas douradas">
+    <div>
+      <blockquote><b>Antes dos aplausos, já existia um sonho.</b> 20 anos depois, ele continua em movimento.</blockquote>
+      <p>Em dois atos, o espetáculo levou o público de um mundo de fantasia, com bonecas, brinquedos e portais encantados, ao baú das lembranças da família Rocha, numa homenagem a todos que ajudaram a transformar um sonho em história.</p>
+      <a class="btn btn-linha" href="espetaculo.html">Ver o programa do espetáculo</a>
     </div>
-    <blockquote><b>Antes dos aplausos, já existia um sonho.</b><br>20 anos depois, ele continua em movimento.</blockquote>
   </div>
-</div></section>
-
-<!-- FICHA TÉCNICA -->
-<style>
-.ficha{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
-.papel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;transition:transform .3s,border-color .3s}
-.papel:hover{transform:translateY(-4px);border-color:var(--gold)}
-.papel h3{font:15px Federo,serif;letter-spacing:.02em;color:var(--gold);margin-bottom:4px}
-.papel p{margin:0;font-weight:600;font-size:18px}
-.papel.largo{grid-column:1/-1}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.chips span{border:1px solid var(--line);border-radius:30px;padding:6px 14px;font-weight:600;background:rgba(233,189,98,.07)}
-</style>
-<section id="ficha" class="band"><div class="wrap">
-  <h2 class="secTit ouro rev">Ficha Técnica</h2>
-  <div class="ficha" id="fichaGrid"></div>
-</div></section>
-
-<!-- BAILARINAS + FRASE FINAL -->
-<style>
-.final{text-align:center}
-.danca{width:min(900px,100%);margin:0 auto;display:block;clip-path:inset(0 100% 0 0);transition:clip-path 3.2s cubic-bezier(.4,0,.2,1);filter:drop-shadow(0 0 12px rgba(233,189,98,.6))}
-.final.on .danca{clip-path:inset(0 0 0 0);animation:balanca 5s 3.2s ease-in-out infinite}
-@keyframes balanca{50%{transform:translateY(-6px);filter:drop-shadow(0 0 22px rgba(233,189,98,.9))}}
-.final blockquote{margin:18px auto 0;max-width:760px;font:clamp(22px,3.8vw,32px)/1.35 Federo,serif}
-.final blockquote b{font-weight:400;color:var(--gold)}
-</style>
-<section class="band final rev" id="final"><div class="wrap">
-  <img class="danca" src="bailarinas.webp" alt="Bailarinas desenhadas em linhas douradas">
-  <blockquote>Porque, há vinte anos, o Ballet Rocha faz muito mais do que ensinar a dançar: <b>une histórias, transforma vidas e continua realizando sonhos na ponta dos pés.</b></blockquote>
-</div></section>
-
-<!-- PATROCINADORES -->
-<style>
-.cartao{background:#fff;border-radius:28px;padding:clamp(18px,4vw,40px);box-shadow:0 0 0 2px var(--gold),0 0 60px rgba(233,189,98,.35);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,3vw,30px) clamp(10px,3vw,28px);align-items:center;justify-items:center}
-.cartao img{max-width:100%;max-height:96px;object-fit:contain;opacity:0;transform:scale(.4) rotate(-6deg);transition:opacity .5s,transform .7s cubic-bezier(.2,1.6,.4,1)}
-.cartao.on img{opacity:1;transform:none}
-.cartao img:hover{transform:scale(1.08)}
-@media(max-width:520px){.cartao img{max-height:64px}}
-</style>
-<section id="patrocinadores" class="band"><div class="wrap">
-  <h2 class="secTit ouro rev">Patrocinadores</h2>
-  <div class="cartao" id="cartao"></div>
-</div></section>
-
-<!-- MAKING OF -->
-<style>
-#making .wrap{max-width:900px;text-align:center}
-.making{position:relative;display:block;aspect-ratio:16/9;border-radius:22px;overflow:hidden;padding:6px;background:linear-gradient(135deg,var(--gold2),var(--gold3));box-shadow:0 0 50px rgba(233,189,98,.4);text-decoration:none;color:var(--ink)}
-.making .tela{position:absolute;inset:6px;border-radius:17px;overflow:hidden;background:#12051f url(familia.jpg) center 30%/cover}
-.making .tela::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(18,5,31,.35),rgba(18,5,31,.85))}
-.making .play{position:absolute;left:50%;top:46%;width:92px;height:92px;margin:-46px 0 0 -46px;border-radius:50%;background:linear-gradient(var(--gold2),var(--gold));display:grid;place-items:center;box-shadow:0 0 0 10px rgba(233,189,98,.25);animation:pulsa 1.8s ease-in-out infinite;transition:transform .3s}
-.making .play::after{content:"";margin-left:8px;border-left:30px solid #2a0838;border-top:19px solid transparent;border-bottom:19px solid transparent}
-.making .leg{position:absolute;left:0;right:0;bottom:7%;font:clamp(18px,3vw,24px) Federo,serif;text-shadow:0 2px 10px #000}
-.making iframe,.making video{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);border:0;border-radius:17px;background:#000;object-fit:contain}
-.making .capa{position:absolute;inset:6px;border:0;border-radius:17px;cursor:pointer;color:var(--ink);background:radial-gradient(circle,rgba(18,5,31,.15),rgba(18,5,31,.7)),url(making-capa.jpg) center/cover;transition:opacity .5s}
-.making:hover .play{transform:scale(1.1)}
-.making.tocando .capa{opacity:0;pointer-events:none}
-.making .capa:focus-visible{outline:3px solid #fff;outline-offset:-6px}
-.making:focus-visible{outline:3px solid #fff;outline-offset:4px}
-</style>
-<section id="making" class="band"><div class="wrap">
-  <h2 class="secTit ouro rev">Making Of</h2>
-  <p class="bauIntro rev">Os bastidores da preparação para os 20 anos do Ballet Rocha.</p>
-  <div class="rev" id="makingBox">
-    <a class="making" href="https://youtu.be/XBr9C1xxpCQ" target="_blank" rel="noopener">
-      <span class="tela"></span><span class="play" aria-hidden="true"></span><span class="leg">Assistir ao making of no YouTube</span>
-    </a>
-  </div>
+  <div class="video rev"><iframe src="https://www.youtube-nocookie.com/embed/XBr9C1xxpCQ?rel=0" title="Making of do espetáculo Ballet Rocha 20 Anos" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 </div></section>
 
 <!-- MATRÍCULAS -->
 <style>
-#matriculas{text-align:center}
-.contato{display:grid;gap:10px;justify-items:center;font-size:18px;margin-top:6px}
-.contato a{color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:6px 18px;border:1px solid var(--line);border-radius:40px;background:var(--card)}
-.contato a:hover{border-color:var(--gold);color:var(--gold2)}
-.contato svg{width:20px;height:20px;flex:none}
-.zap{display:inline-flex;align-items:center;gap:12px;margin:4px auto 22px;padding:16px 28px;min-height:56px;border-radius:40px;background:#25d366;color:#fff;font:700 clamp(17px,2.6vw,20px) Quicksand,sans-serif;text-decoration:none;box-shadow:0 0 0 6px rgba(37,211,102,.22),0 12px 34px rgba(0,0,0,.4);animation:zapPulsa 2s ease-in-out infinite;transition:transform .25s}
-.zap svg{width:30px;height:30px;flex:none}
-.zap:hover{transform:translateY(-3px) scale(1.03)}
-.zap:focus-visible{outline:3px solid #fff;outline-offset:4px}
-@keyframes zapPulsa{50%{box-shadow:0 0 0 14px rgba(37,211,102,.05),0 12px 34px rgba(0,0,0,.4)}}
-.rodape{width:min(220px,50vw);margin:44px auto 10px;display:block;opacity:.9}
-footer{text-align:center;color:var(--soft);font-size:14px;padding:0 16px 40px}
-.cred{display:inline-block;margin-top:10px;font-size:13px;opacity:.85}.cred a{color:var(--gold2);text-decoration:none;font-weight:600}.cred a:hover{text-decoration:underline}
+#matriculas .mat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(22px,4vw,44px);align-items:center;border:2px solid var(--zap);border-radius:30px;padding:clamp(24px,5vw,50px);background:radial-gradient(ellipse at 0% 0%,rgba(37,211,102,.16),transparent 60%),var(--card);box-shadow:0 0 60px rgba(37,211,102,.18)}
+#matriculas h2{font-size:clamp(30px,5vw,48px)}
+#matriculas .ano{display:inline-block;margin:10px 0 16px;padding:6px 16px;border-radius:30px;background:var(--zap);color:#fff;font-weight:700}
+#matriculas p{color:var(--soft);margin:0 0 24px}
+.contatos{display:grid;gap:12px}
+.contatos a,.contatos div{display:flex;align-items:center;gap:12px;min-height:56px;padding:12px 18px;border-radius:18px;border:1px solid var(--line);background:rgba(18,5,31,.5);color:var(--ink);text-decoration:none;font-weight:600}
+.contatos a:hover{border-color:var(--gold);color:var(--gold2)}
+.contatos svg{width:24px;height:24px;flex:none}
+.contatos small{display:block;font-weight:500;color:var(--soft);font-size:14px}
+@media(max-width:760px){#matriculas .mat{grid-template-columns:minmax(0,1fr);text-align:center}}
 </style>
 <section id="matriculas" class="band"><div class="wrap">
-  <h2 class="secTit ouro rev">Matrículas Abertas para 2027</h2>
-  <a class="zap rev" href="https://wa.me/5588996500403?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20espet%C3%A1culo%20Ballet%20Rocha%2020%20Anos%20e%20quero%20fazer%20a%20matr%C3%ADcula%20para%202027." target="_blank" rel="noopener">
-    <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.4 3.4 14.6 14.6 0 0 0 5.6 4.9c2.1.9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>
-    Matricule-se pelo WhatsApp
-  </a>
-  <div class="contato rev">
-    <a href="tel:+5588996500403"><svg viewBox="0 0 24 24" fill="none" stroke="#e9bd62" stroke-width="2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>(88) 9.9650-0403</a>
-    <a href="https://www.instagram.com/balletrocha/"><svg viewBox="0 0 24 24" fill="none" stroke="#e9bd62" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#e9bd62"/></svg>@balletrocha</a>
-    <span style="color:var(--soft)">Rua São Bento, 460. Bairro São Miguel</span>
+  <div class="mat rev">
+    <div>
+      <h2 class="ouro">Matrículas abertas</h2>
+      <span class="ano">Turmas 2027</span>
+      <p>Garanta a vaga da sua bailarina ou do seu bailarino. Fale com a gente pelo WhatsApp para conhecer as turmas, os horários e os valores.</p>
+      <a class="btn btn-zap" id="zapMat" href="https://wa.me/5588996500403?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Ballet%20Rocha%20e%20quero%20informa%C3%A7%C3%B5es%20sobre%20as%20matr%C3%ADculas%202027." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Matricule-se pelo WhatsApp</a>
+    </div>
+    <div class="contatos" id="contato">
+      <a href="https://wa.me/5588996500403" target="_blank" rel="noopener"><svg style="color:#25d366"><use href="#wa"/></svg><span>(88) 9.9650-0403<small>WhatsApp e telefone</small></span></a>
+      <a href="https://www.instagram.com/balletrocha/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#e9bd62" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#e9bd62"/></svg><span>@balletrocha<small>Siga no Instagram</small></span></a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Rua+S%C3%A3o+Bento+460+S%C3%A3o+Miguel+Juazeiro+do+Norte+CE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#e9bd62" stroke-width="2"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Rua São Bento, 460<small>Bairro São Miguel, Juazeiro do Norte (CE)</small></span></a>
+    </div>
   </div>
-  <img class="rodape rev" src="logo.webp" alt="Ballet Rocha 20 Anos">
 </div></section>
-<footer>Ballet Rocha · Há 20 anos, realizando sonhos nas pontas dos pés.<br><span class="cred">Desenvolvido por <a href="https://www.agenciai360.com.br" target="_blank" rel="noopener">i360 Marketing</a></span></footer>
+
+<!-- PARCEIROS -->
+<style>
+.cartao{background:#fff;border-radius:28px;padding:clamp(18px,4vw,40px);box-shadow:0 0 0 2px var(--gold),0 0 60px rgba(233,189,98,.3);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,3vw,30px);align-items:center;justify-items:center}
+.cartao img{max-width:100%;max-height:90px;object-fit:contain;opacity:0;transform:scale(.5);transition:opacity .5s,transform .7s cubic-bezier(.2,1.6,.4,1)}
+.cartao.on img{opacity:1;transform:none}
+@media(max-width:600px){.cartao{grid-template-columns:repeat(3,minmax(0,1fr))}.cartao img{max-height:60px}}
+</style>
+<section id="parceiros" class="band"><div class="wrap">
+  <h2 class="secTit ouro rev">Parceiros</h2>
+  <p class="secSub rev">Quem acreditou e celebrou os 20 anos com a gente.</p>
+  <div class="cartao" id="cartao"></div>
+</div></section>
+
+<!-- RODAPÉ -->
+<style>
+footer{text-align:center;color:var(--soft);font-size:14px;padding:30px 16px 44px;border-top:1px solid var(--line);background:rgba(18,5,31,.6)}
+footer img{width:min(200px,50vw);display:block;margin:0 auto 14px}
+footer a{color:var(--gold2);text-decoration:none;font-weight:600}
+.flutua{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:var(--zap);color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.4);animation:zap 2s ease-in-out infinite}
+.flutua svg{width:32px;height:32px}
+@keyframes zap{50%{box-shadow:0 0 0 12px rgba(37,211,102,.18),0 8px 24px rgba(0,0,0,.4)}}
+</style>
+<footer>
+  <img src="logo.webp" alt="Ballet Rocha 20 Anos">
+  Ballet Rocha · Há 20 anos, realizando sonhos nas pontas dos pés.<br>
+  Rua São Bento, 460, São Miguel, Juazeiro do Norte (CE) · (88) 9.9650-0403<br>
+  <span style="display:inline-block;margin-top:10px">Desenvolvido por <a href="https://www.agenciai360.com.br" target="_blank" rel="noopener">i360 Marketing</a></span>
+</footer>
+<a class="flutua" href="https://wa.me/5588996500403?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Ballet%20Rocha%20e%20quero%20informa%C3%A7%C3%B5es%20sobre%20as%20matr%C3%ADculas%202027." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="#wa"/></svg></a>
 
 <script>
 {
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-/* ---------- dados ---------- */
-const ficha = [
-  ['Direção geral','Beatriz Rocha'],
-  ['Direção artística','Clara Rocha'],
-  ['Direção coreográfica','Beatriz Rocha, Clara Rocha e Carolina Rocha'],
-  ['Ensaiadora geral','Carolina Rocha'],
-  ['Atores convidados','Carolina Rocha e João Sozinho'],
-  ['Realização','Ballet Rocha']
-];
-const profs = ['Beatriz Rocha','Clara Rocha','Carolina Rocha','Bruna Vitória','Erika Denise','Kelly Silva','Laiane Nunes'];
-const fg = document.getElementById('fichaGrid');
-fg.innerHTML = ficha.map(([a,b],i)=>`<div class="papel rev" style="transition-delay:${i*.08}s"><h3>${a}</h3><p>${b}</p></div>`).join('')
-  + `<div class="papel largo rev"><h3>Professoras</h3><div class="chips">${profs.map(p=>`<span>${p}</span>`).join('')}</div></div>`;
-const cartao = document.getElementById('cartao');
-cartao.innerHTML = Array.from({length:12},(_,i)=>`<img src="p${String(i).padStart(2,'0')}.webp" alt="Patrocinador ${i+1}" style="transition-delay:${i*.09}s">`).join('');
+if(/claude\.ai|claudeusercontent|anthropic/.test(location.hostname)){const v=document.querySelector('.video');v.innerHTML='<a href="https://youtu.be/XBr9C1xxpCQ" target="_blank" rel="noopener" style="display:grid;place-items:center;height:100%;border-radius:15px;background:#12051f url(familia.jpg) center/cover;color:#fff;text-decoration:none;font:22px Federo,serif;text-shadow:0 2px 10px #000">▶ Assistir ao making of</a>';}
+const tr=document.getElementById('trilho');
+const passo=()=>{const c=tr.querySelector('.era');return c?c.getBoundingClientRect().width+16:320};
+document.getElementById('hbPrev').addEventListener('click',()=>tr.scrollBy({left:-passo(),behavior:'smooth'}));
+document.getElementById('hbNext').addEventListener('click',()=>tr.scrollBy({left:passo(),behavior:'smooth'}));
+tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){tr.scrollBy({left:passo(),behavior:'smooth'})}if(e.key==='ArrowLeft'){tr.scrollBy({left:-passo(),behavior:'smooth'})}});
+tr.tabIndex=0;
 const nomes=['Objetivo Juazeiro','Juá','Clínica Ultrassomos','vcast','T21 Comunicação','Imprima','Santa Clara','Hospital Veterinário Ello','Ótica Mobile','i360','D’Flores','Compasso Mídia Exterior'];
-cartao.querySelectorAll('img').forEach((im,i)=>im.alt=nomes[i]);
+document.getElementById('cartao').innerHTML = nomes.map((n,i)=>`<img src="p${String(i).padStart(2,'0')}.webp" alt="${n}" style="transition-delay:${i*.08}s">`).join('');
 
-/* ---------- making of: player embutido quando hospedado fora do Claude ---------- */
-if(!/claude\.ai|claudeusercontent|anthropic/.test(location.hostname) && location.protocol.startsWith('http')){
-  const box=document.getElementById('makingBox');
-  box.innerHTML='<div class="making"><iframe src="https://www.youtube-nocookie.com/embed/XBr9C1xxpCQ?rel=0" title="Making of Ballet Rocha 20 Anos" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>';
-}
-
-/* ---------- ESPETÁCULO letra a letra ---------- */
-const esp=document.querySelector('.esp');
-esp.innerHTML=[...'ESPETÁCULO'].map((c,i)=>`<span class="ouro" style="animation-delay:${.15+i*.09}s">${c}</span>`).join('');
-
-/* ---------- cortina ---------- */
-const cort=document.getElementById('cortina');
-let aberta=false;
-function abrir(){ if(aberta) return; aberta=true; cort.classList.add('aberta'); document.body.classList.remove('fechado');
-  setTimeout(()=>document.body.classList.add('show'),700); setTimeout(()=>{cort.classList.add('fim');cort.setAttribute('aria-hidden','true')},2700); explosao(innerWidth/2,innerHeight*.4,60); }
-document.getElementById('abrir').addEventListener('click',abrir);
-setTimeout(abrir, RM?0:3500);
-
-/* ---------- dias: hoje / amanhã ---------- */
-function atualizaDias(){
-  const n=new Date(), y=n.getFullYear(), m=n.getMonth(), d=n.getDate(), h=n.getHours()+n.getMinutes()/60;
-  const emDez = (y===2026 && m===11);
-  document.querySelectorAll('.dia').forEach(el=>{
-    const dd=+el.dataset.d, lab=el.querySelector('small'), base = dd===5?'Sábado':'Domingo';
-    el.classList.remove('hoje','passou');
-    if(emDez && d===dd){ el.classList.add('hoje'); lab.textContent='Hoje · '+base; }
-    else if(emDez && d===dd-1){ lab.textContent='Amanhã · '+base; }
-    else if(emDez && d>dd){ el.classList.add('passou'); lab.textContent=base+' · realizado'; }
-    else lab.textContent=base;
-  });
-  const c=document.getElementById('contagem');
-  if(emDez && (d===5||d===6)){
-    if(h<19){ const min=Math.round((19-h)*60); c.textContent=`Hoje, a cortina abre em ${Math.floor(min/60)}h ${String(min%60).padStart(2,'0')}min`; }
-    else if(h<22){ c.textContent= d===5 ? 'O espetáculo está em cena agora. Amanhã tem de novo, às 19h!' : 'O espetáculo está em cena agora. Aproveite cada passo!'; }
-    else c.textContent = d===5 ? 'Amanhã, domingo, às 19h, tem a segunda apresentação.' : 'Obrigado por fazer parte desses 20 anos!';
-  } else c.textContent='';
-}
-atualizaDias(); setInterval(atualizaDias,30000);
-
-/* ---------- revelar ao rolar ---------- */
-const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target);} }),{threshold:.18});
+const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target);} }),{threshold:.15});
 document.querySelectorAll('.rev,#cartao').forEach(el=>io.observe(el));
 
-/* ---------- Era uma vez... ---------- */
-const era=document.getElementById('eraUma'); let digitou=false;
-const ioE=new IntersectionObserver(es=>{ if(es[0].isIntersecting && !digitou){ digitou=true; const t='Era uma vez...'; let i=0;
-  const tick=()=>{ era.textContent=t.slice(0,++i); if(i<t.length) setTimeout(tick,110); else era.classList.add('ok'); }; RM?(era.textContent=t,era.classList.add('ok')):tick(); } },{threshold:.5});
-ioE.observe(era);
+const links=[...document.querySelectorAll('.topo nav a')];
+const ioN=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting) links.forEach(a=>a.classList.toggle('atual',a.getAttribute('href')==='#'+e.target.id)); }),{rootMargin:'-45% 0px -50% 0px'});
+['historia','equipe','aulas','ballet','espetaculo','matriculas'].forEach(id=>{const s=document.getElementById(id); if(s) ioN.observe(s);});
 
-/* ---------- navegação ativa ---------- */
-const links=[...document.querySelectorAll('nav a')];
-const ioN=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ links.forEach(a=>a.classList.toggle('atual',a.getAttribute('href')==='#'+e.target.id)); } }),{rootMargin:'-45% 0px -50% 0px'});
-links.forEach(a=>{ const s=document.querySelector(a.getAttribute('href')); if(s) ioN.observe(s); });
-
-/* ---------- baú ---------- */
-const bau=document.getElementById('bau'), bauBtn=document.getElementById('bauBtn');
-bauBtn.addEventListener('click',e=>{ if(bau.classList.contains('aberto')) return; bau.classList.add('aberto'); bau.querySelector('.lembranca').setAttribute('aria-hidden','false');
-  bauBtn.setAttribute('aria-label','Baú das lembranças aberto'); const r=bauBtn.getBoundingClientRect(); explosao(r.left+r.width/2,r.top+r.height*.45,90); });
-
-/* ---------- poeira dourada + explosões ---------- */
 const cv=document.getElementById('poeira'), cx=cv.getContext('2d'); let W=0,H=0,dpr=1;
 function tam(){ dpr=Math.min(2,devicePixelRatio||1); W=cv.width=innerWidth*dpr; H=cv.height=innerHeight*dpr; }
 tam(); addEventListener('resize',tam);
-const pts=Array.from({length:70},()=>({x:Math.random(),y:Math.random(),v:.2+Math.random()*.8,f:Math.random()*6.28,r:.6+Math.random()*1.6}));
-let faiscas=[];
-function explosao(x,y,n){ if(RM) return; for(let i=0;i<n;i++){ const a=Math.random()*6.28, s=2+Math.random()*7; faiscas.push({x:x*dpr,y:y*dpr,vx:Math.cos(a)*s*dpr,vy:Math.sin(a)*s*dpr-2*dpr,l:1,r:(1+Math.random()*2.2)*dpr}); } }
-document.getElementById('magia').addEventListener('click',e=>{ const cs=document.getElementById('casal'); cs.classList.remove('dancando'); void cs.getBoundingClientRect(); cs.classList.add('dancando'); clearTimeout(window._dz); window._dz=setTimeout(()=>cs.classList.remove('dancando'),12100); explosao(e.clientX||innerWidth/2,e.clientY||innerHeight/2,120); document.getElementById('palco').animate([{filter:'brightness(1)'},{filter:'brightness(1.6)'},{filter:'brightness(1)'}],{duration:900}); });
-let t0=performance.now();
-function estrela(x,y,s,a){ cx.globalAlpha=a; cx.beginPath(); cx.moveTo(x,y-s); cx.lineTo(x+s*.25,y); cx.lineTo(x,y+s); cx.lineTo(x-s*.25,y); cx.closePath(); cx.moveTo(x-s,y); cx.lineTo(x,y-s*.25); cx.lineTo(x+s,y); cx.lineTo(x,y+s*.25); cx.closePath(); cx.fill(); }
-function loop(now){
-  const t=(now-t0)/1000; cx.clearRect(0,0,W,H); cx.fillStyle='#ffe3a3';
-  for(const p of pts){ const x=((p.x*W+Math.sin(t*.5+p.f)*20*dpr)%W+W)%W, y=((p.y*H-t*p.v*18*dpr)%H+H)%H;
-    cx.globalAlpha=.25+.6*Math.sin(t*(1+p.v)+p.f)**2; cx.beginPath(); cx.arc(x,y,p.r*dpr,0,6.28); cx.fill(); }
-  faiscas=faiscas.filter(f=>f.l>0);
-  for(const f of faiscas){ f.x+=f.vx; f.y+=f.vy; f.vy+=.12*dpr; f.vx*=.98; f.l-=.012; estrela(f.x,f.y,f.r*2.2,Math.max(0,f.l)); }
-  cx.globalAlpha=1; requestAnimationFrame(loop);
-}
+const pts=Array.from({length:60},()=>({x:Math.random(),y:Math.random(),v:.2+Math.random()*.8,f:Math.random()*6.28,r:.6+Math.random()*1.5}));
+const t0=performance.now();
+function loop(now){ const t=(now-t0)/1000; cx.clearRect(0,0,W,H); cx.fillStyle='#ffe3a3';
+  for(const p of pts){ const x=((p.x*W+Math.sin(t*.5+p.f)*20*dpr)%W+W)%W, y=((p.y*H-t*p.v*16*dpr)%H+H)%H;
+    cx.globalAlpha=.2+.55*Math.sin(t*(1+p.v)+p.f)**2; cx.beginPath(); cx.arc(x,y,p.r*dpr,0,6.28); cx.fill(); }
+  cx.globalAlpha=1; requestAnimationFrame(loop); }
 if(!RM) requestAnimationFrame(loop);
 }
 </script>
