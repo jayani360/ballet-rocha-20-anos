@@ -94,7 +94,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(18,5,31,.78);backdrop-fi
     <h1>Ballet Rocha</h1>
     <img class="logo" src="logo.webp" alt="Ballet Rocha 20 Anos">
     <p class="lema"><b>Há 20 anos,</b> realizando sonhos nas pontas dos pés.</p>
-    <p class="intro">Uma escola de ballet de família, em Juazeiro do Norte, que há duas décadas une histórias, transforma vidas e leva gerações de bailarinas e bailarinos ao palco.</p>
+    <p class="intro">Uma escola de ballet clássico de família, em Juazeiro do Norte, do infantil ao adulto, que há duas décadas une histórias, transforma vidas e leva gerações de bailarinas e bailarinos ao palco.</p>
     <div class="botoes">
       <a class="btn btn-zap" href="#matriculas"><svg><use href="#wa"/></svg>Quero me matricular</a>
       <a class="btn btn-linha" href="#historia">Conheça nossa história</a>
@@ -197,17 +197,19 @@ header{position:sticky;top:0;z-index:20;background:rgba(18,5,31,.78);backdrop-fi
 .aula svg{width:52px;height:52px;margin-bottom:12px}
 .aula h3{font:24px Federo,serif;color:var(--gold2);margin-bottom:6px}
 .aula p{margin:0;color:var(--soft)}
+.turmas{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.turmas span{font-size:14px;font-weight:600;padding:4px 12px;border-radius:20px;border:1px solid var(--line);color:var(--gold2);background:rgba(233,189,98,.07)}
 .nota{text-align:center;margin-top:22px;color:var(--soft)}
 .nota a{color:var(--gold2)}
 @media(max-width:760px){.aulas{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="aulas" class="band"><div class="wrap">
   <h2 class="secTit ouro rev">Nossas aulas</h2>
-  <p class="secSub rev">Do primeiro plié ao palco, cada aluno no seu tempo.</p>
+  <p class="secSub rev">Ballet clássico do infantil ao adulto. Do primeiro plié ao palco, cada aluno no seu tempo.</p>
   <div class="aulas">
-    <div class="aula rev"><svg viewBox="0 0 64 64" fill="none" stroke="#e9bd62" stroke-width="2.4" stroke-linecap="round"><circle cx="32" cy="12" r="6"/><path d="M32 18v14M22 26l10 4l10-4M20 40q12-8 24 0q-12 6-24 0M30 44l-2 14M34 44l2 14"/></svg><h3>Ballet infantil</h3><p>O primeiro contato com a dança, com ludicidade, musicalidade e muita delicadeza, para as pequenas grandes artistas.</p></div>
-    <div class="aula rev" style="transition-delay:.1s"><svg viewBox="0 0 64 64" fill="none" stroke="#e9bd62" stroke-width="2.4" stroke-linecap="round"><circle cx="30" cy="10" r="6"/><path d="M30 16l2 18M32 22l14-10M32 22l-16 4M18 40q14-10 28 0q-14 6-28 0M30 44l-4 16M34 44l14 8"/></svg><h3>Técnica e evolução</h3><p>Aulas de ballet clássico com disciplina e cuidado, desenvolvendo técnica, postura e expressão ao longo dos anos.</p></div>
-    <div class="aula rev" style="transition-delay:.2s"><svg viewBox="0 0 64 64" fill="none" stroke="#e9bd62" stroke-width="2.4" stroke-linecap="round"><path d="M8 54h48M12 54V18q20-10 40 0v36"/><path d="M12 18q6 14 0 26M52 18q-6 14 0 26"/><circle cx="32" cy="30" r="4"/><path d="M32 34v10M27 40h10"/></svg><h3>Corpo de baile e palco</h3><p>Os alunos vivem a experiência dos grandes espetáculos, como a celebração dos 20 anos do Ballet Rocha.</p></div>
+    <div class="aula rev"><svg viewBox="0 0 64 64" fill="none" stroke="#e9bd62" stroke-width="2.4" stroke-linecap="round"><circle cx="32" cy="12" r="6"/><path d="M32 18v14M22 26l10 4l10-4M20 40q12-8 24 0q-12 6-24 0M30 44l-2 14M34 44l2 14"/></svg><h3>Ballet infantil</h3><p>O primeiro contato com a dança, com ludicidade, musicalidade e delicadeza.</p><div class="turmas"><span>Baby Class</span><span>Pré-Pontinha</span><span>Preliminar</span><span>Ballet Infantil</span></div></div>
+    <div class="aula rev" style="transition-delay:.1s"><svg viewBox="0 0 64 64" fill="none" stroke="#e9bd62" stroke-width="2.4" stroke-linecap="round"><circle cx="30" cy="10" r="6"/><path d="M30 16l2 18M32 22l14-10M32 22l-16 4M18 40q14-10 28 0q-14 6-28 0M30 44l-4 16M34 44l14 8"/></svg><h3>Ballet juvenil</h3><p>Técnica clássica com disciplina e cuidado, desenvolvendo postura, expressão e a evolução para as pontas.</p><div class="turmas"><span>Iniciante</span><span>Intermediário</span><span>Juvenil</span><span>Avançado</span></div></div>
+    <div class="aula rev" style="transition-delay:.2s"><svg viewBox="0 0 64 64" fill="none" stroke="#e9bd62" stroke-width="2.4" stroke-linecap="round"><circle cx="32" cy="10" r="6"/><path d="M32 16v18M32 22l-14-8M32 22l14-8M20 40q12-8 24 0q-12 6-24 0M30 44l-1 16M34 44l1 16"/><path d="M27 60h4M33 60h4"/></svg><h3>Ballet adulto</h3><p>Nunca é tarde para dançar. Turmas para adultos que querem começar ou voltar ao ballet, inclusive com aulas de ponta.</p><div class="turmas"><span>Ballet Adulto</span><span>Adulto Ponta</span></div></div>
   </div>
   <p class="nota rev">Turmas, idades e horários: <a href="#matriculas">fale com a gente pelo WhatsApp</a>.</p>
 </div></section>
@@ -288,7 +290,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(18,5,31,.78);backdrop-fi
     <div>
       <h2 class="ouro">Matrículas abertas</h2>
       <span class="ano">Turmas 2027</span>
-      <p>Garanta a vaga da sua bailarina ou do seu bailarino. Fale com a gente pelo WhatsApp para conhecer as turmas, os horários e os valores.</p>
+      <p>Turmas para crianças, jovens e adultos. Fale com a gente pelo WhatsApp para conhecer as turmas, os horários e os valores.</p>
       <a class="btn btn-zap" id="zapMat" href="https://wa.me/5588996500403?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Ballet%20Rocha%20e%20quero%20informa%C3%A7%C3%B5es%20sobre%20as%20matr%C3%ADculas%202027." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Matricule-se pelo WhatsApp</a>
     </div>
     <div class="contatos" id="contato">
